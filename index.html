@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Organize your exam preparation, track syllabus progress, plan study sessions and practice questions.">
+    <title>StudySphere · Your study space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <a class="brand" href="#overview"><span class="brand-icon">✦</span><span>Study<span>Sphere</span><small>YOUR
+                        STUDY SPACE</small></span></a>
+            <p class="nav-label">WORKSPACE</p>
+            <nav aria-label="Main navigation">
+                <a class="nav-home" href="#overview"><span>▦</span> Overview</a>
+                <a href="#subjects"><span>▤</span> Subjects</a>
+                <a href="#syllabus"><span>☑</span> Syllabus tracker</a>
+                <a href="#timetable"><span>▣</span> Study timetable</a>
+                <a href="#mock"><span>◈</span> Mock tests</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <div class="study-tip"><span class="tip-icon">✳</span><strong>Small steps, big results.</strong>
+                    <p>Focus on progress, not perfection.</p>
+                </div>
+                <div class="profile"><span class="avatar">S</span>
+                    <div><b>Shahbaj</b><small>Student</small></div><a class="logout" href="login.html"
+                        title="Return to login demo">Log out</a>
+                </div>
+            </div>
+        </aside>
+        <main id="overview">
+            <header class="topbar">
+                <div><span class="eyebrow">MY DASHBOARD</span>
+                    <h1>Good to see you, Shahbaj!</h1>
+                    <p>Here's your space to stay on track and prepare with confidence.</p>
+                </div>
+                <div class="topbar-actions"><a class="button outline" href="#timetable">▣ &nbsp; Study plan</a><a
+                        class="button outline auth-nav" href="login.html">Log in</a><a
+                        class="button auth-nav signup-nav" href="signup.html">Sign up</a></div>
+            </header>
+            <section class="hero">
+                <div class="hero-content"><span class="hero-label">YOUR PREPARATION JOURNEY</span>
+                    <h2>Make every study<br>session count.</h2>
+                    <p>Build a little momentum every day.<br>Your next milestone starts here.</p><a
+                        class="button primary" href="#syllabus">Continue studying</a>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="planet"></div>
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="star star-a">✦</div>
+                    <div class="star star-b">✧</div>
+                    <div class="star star-c">✦</div>
+                    <div class="book"><i></i><i></i><i></i><i></i></div>
+                    <div class="book-spine"></div>
+                    <div class="float-card">✓ <span>One step closer!</span></div>
+                </div>
+            </section>
+            <section class="stats" aria-label="Preparation statistics">
+                <div class="stat"><span class="stat-icon violet">▤</span>
+                    <div><small>Subjects</small><strong>4</strong><span>In your study plan</span></div>
+                </div>
+                <div class="stat"><span class="stat-icon green">✓</span>
+                    <div><small>Topics completed</small><strong class="topic-count"></strong><span>Of 12 syllabus
+                            topics</span></div>
+                </div>
+                <div class="stat"><span class="stat-icon gold">◷</span>
+                    <div><small>Planned sessions</small><strong>5</strong><span>This week</span></div>
+                </div>
+                <div class="stat"><span class="stat-icon blue">◈</span>
+                    <div><small>Practice test</small><strong>1</strong><span>Ready to attempt</span></div>
+                </div>
+            </section>
+            <section id="subjects" class="section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Your subjects</h2>
+                        <p>Pick a subject and start learning.</p>
+                    </div><a class="text-link" href="#syllabus">View full syllabus</a>
+                </div>
+                <div class="subject-grid">
+                    <a href="#physics" class="subject physics">
+                        <div class="subject-top"><span class="subject-icon">⚛</span><span
+                                class="subject-tag">Science</span></div>
+                        <h3>Physics</h3>
+                        <p>Mechanics, energy &amp; motion</p>
+                        <div class="progress">
+                            <div class="fill"></div>
+                        </div>
+                        <div class="subject-bottom"><span class="subject-count"></span><span>3 topics</span></div>
+                    </a>
+                    <a href="#math" class="subject math">
+                        <div class="subject-top"><span class="subject-icon">∑</span><span
+                                class="subject-tag">Aptitude</span></div>
+                        <h3>Mathematics</h3>
+                        <p>Numbers, algebra &amp; reasoning</p>
+                        <div class="progress">
+                            <div class="fill"></div>
+                        </div>
+                        <div class="subject-bottom"><span class="subject-count"></span><span>3 topics</span></div>
+                    </a>
+                    <a href="#english" class="subject english">
+                        <div class="subject-top"><span class="subject-icon">Aa</span><span
+                                class="subject-tag">Language</span></div>
+                        <h3>English</h3>
+                        <p>Grammar, vocabulary &amp; reading</p>
+                        <div class="progress">
+                            <div class="fill"></div>
+                        </div>
+                        <div class="subject-bottom"><span class="subject-count"></span><span>3 topics</span></div>
+                    </a>
+                    <a href="#gk" class="subject gk">
+                        <div class="subject-top"><span class="subject-icon">◎</span><span
+                                class="subject-tag">Awareness</span></div>
+                        <h3>General Knowledge</h3>
+                        <p>History, geography &amp; polity</p>
+                        <div class="progress">
+                            <div class="fill"></div>
+                        </div>
+                        <div class="subject-bottom"><span class="subject-count"></span><span>3 topics</span></div>
+                    </a>
+                </div>
+            </section>
+            <div class="work-grid">
+                <section id="syllabus" class="panel syllabus">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Syllabus tracker</h2>
+                            <p>Check off topics as you master them.</p>
+                        </div><span class="completion"><span class="percentage"></span> complete</span>
+                    </div>
+                    <div class="progress overall">
+                        <div class="fill"></div>
+                    </div>
+                    <div class="topics">
+                        <div class="topic-group" id="physics">
+                            <h3><span class="mini-icon phys">⚛</span>Physics</h3><label><input id="p1" type="checkbox"
+                                    checked>Units and measurements</label><label><input id="p2" type="checkbox">Laws of
+                                motion</label><label><input id="p3" type="checkbox">Work, energy and power</label>
+                        </div>
+                        <div class="topic-group" id="math">
+                            <h3><span class="mini-icon mat">∑</span>Mathematics</h3><label><input id="m1"
+                                    type="checkbox" checked>Number system</label><label><input id="m2" type="checkbox"
+                                    checked>Percentages and ratios</label><label><input id="m3" type="checkbox">Algebra
+                                fundamentals</label>
+                        </div>
+                        <div class="topic-group" id="english">
+                            <h3><span class="mini-icon eng">Aa</span>English</h3><label><input id="e1" type="checkbox"
+                                    checked>Parts of speech</label><label><input id="e2"
+                                    type="checkbox">Vocabulary</label><label><input id="e3" type="checkbox">Reading
+                                comprehension</label>
+                        </div>
+                        <div class="topic-group" id="gk">
+                            <h3><span class="mini-icon gen">◎</span>General Knowledge</h3><label><input id="g1"
+                                    type="checkbox">Indian history</label><label><input id="g2"
+                                    type="checkbox">Geography</label><label><input id="g3" type="checkbox">Indian
+                                polity</label>
+                        </div>
+                    </div><small class="hint">Sample syllabus · progress resets when the page is reloaded.</small>
+                </section>
+                <section id="timetable" class="panel timetable">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Study timetable</h2>
+                            <p>Your weekly study plan.</p>
+                        </div><span class="calendar-icon">▣</span>
+                    </div>
+                    <div class="schedule">
+                        <label class="session"><input type="checkbox"><span class="date"><b>MON</b><small>Day
+                                    1</small></span><span class="session-info"><strong>Physics</strong><small>09:00 –
+                                    10:00 AM · Laws of motion</small></span><span class="dot phys"></span></label>
+                        <label class="session"><input type="checkbox"><span class="date"><b>TUE</b><small>Day
+                                    2</small></span><span class="session-info"><strong>Mathematics</strong><small>10:00
+                                    – 11:00 AM · Algebra</small></span><span class="dot mat"></span></label>
+                        <label class="session"><input type="checkbox"><span class="date"><b>WED</b><small>Day
+                                    3</small></span><span class="session-info"><strong>English</strong><small>09:00 –
+                                    10:00 AM · Vocabulary</small></span><span class="dot eng"></span></label>
+                        <label class="session"><input type="checkbox"><span class="date"><b>THU</b><small>Day
+                                    4</small></span><span class="session-info"><strong>General
+                                    Knowledge</strong><small>04:00 – 05:00 PM · Indian history</small></span><span
+                                class="dot gen"></span></label>
+                        <label class="session"><input type="checkbox"><span class="date"><b>FRI</b><small>Day
+                                    5</small></span><span class="session-info"><strong>Revision &amp;
+                                    practice</strong><small>05:00 – 06:00 PM · Mixed quiz</small></span><span
+                                class="dot phys"></span></label>
+                    </div>
+                    <div class="week-note">✓ &nbsp; Tick a session when you finish it.</div>
+                </section>
+            </div>
+            <section id="mock" class="panel mock">
+                <div class="section-heading">
+                    <div>
+                        <h2>Mock test</h2>
+                        <p>Put your knowledge to the test with a quick mixed quiz.</p>
+                    </div><span class="pill">3 questions</span>
+                </div>
+                <details>
+                    <summary><span class="mock-title"><span class="stat-icon violet">◈</span><span><strong>Quick
+                                    practice test</strong><small>Physics · Mathematics ·
+                                    English</small></span></span><span class="open-label"><span class="start-text">Start
+                                test</span><span class="close-text">Close test</span></span></summary>
+                    <form class="quiz">
+                        <fieldset>
+                            <legend>1. What is the SI unit of force?</legend><label><input name="q1" type="radio">
+                                Joule</label><label class="correct"><input name="q1" type="radio">
+                                Newton</label><label><input name="q1" type="radio"> Watt</label>
+                            <p class="feedback">Answer: Newton (N). Force = mass × acceleration.</p>
+                        </fieldset>
+                        <fieldset>
+                            <legend>2. What is 25% of 200?</legend><label class="correct"><input name="q2" type="radio">
+                                50</label><label><input name="q2" type="radio"> 25</label><label><input name="q2"
+                                    type="radio"> 75</label>
+                            <p class="feedback">Answer: 50, because 200 × 25/100 = 50.</p>
+                        </fieldset>
+                        <fieldset>
+                            <legend>3. Choose the correct sentence.</legend><label><input name="q3" type="radio"> She go
+                                to school.</label><label class="correct"><input name="q3" type="radio"> She goes to
+                                school.</label><label><input name="q3" type="radio"> She going to school.</label>
+                            <p class="feedback">Answer: She goes to school. A singular third-person subject takes
+                                “goes”.</p>
+                        </fieldset>
+                        <div class="quiz-actions"><label class="reveal"><input id="reveal" type="checkbox"> Check
+                                answers</label><button type="reset" class="button outline">Reset test</button></div>
+                        <div class="result">Your score: <strong class="quiz-score"></strong> / 3</div>
+                    </form>
+                </details>
+            </section>
+            <footer>StudySphere · Made for focused learning <span>HTML &amp; CSS only</span></footer>
+        </main>
+    </div>
+</body>
+
+</html>
