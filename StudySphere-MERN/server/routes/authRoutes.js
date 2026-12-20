@@ -1,0 +1,11 @@
+import {Router} from 'express';
+import rateLimit from 'express-rate-limit';
+import {signup,login,me,logout} from '../controllers/authController.js';
+import {requireAuth} from '../middleware/auth.js';
+const router=Router();
+const limit=rateLimit({windowMs:15*60*1000,limit:30,standardHeaders:'draft-7',legacyHeaders:false,message:{message:'Too many attempts. Try again later.'}});
+router.post('/signup',limit,signup);
+router.post('/login',limit,login);
+router.get('/me',requireAuth,me);
+router.post('/logout',logout);
+export default router;
